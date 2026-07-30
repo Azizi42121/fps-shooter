@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FPS Arena</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="wrapper">
+      <canvas id="gameCanvas"></canvas>
+
+      <div id="hud">
+        <div id="healthBar">
+          <div id="healthFill"></div>
+          <span id="healthText">100</span>
+        </div>
+
+        <div id="ammoDisplay">
+          <span id="ammoCount">12</span> / <span id="ammoReserve">48</span>
+        </div>
+
+        <div id="enemyDisplay">
+          ENEMIES: <span id="enemyCount">0</span>
+        </div>
+
+        <div id="scoreDisplay">
+          SCORE: <span id="scoreVal">0</span>
+        </div>
+      </div>
+
+      <div id="crosshair">+</div>
+
+      <div id="killMsg"></div>
+
+      <div id="overlay">
+        <div id="overlayText">CLICK TO PLAY</div>
+        <div id="overlaySub">Move: WASD &nbsp;|&nbsp; Look: Mouse &nbsp;|&nbsp; Shoot: Click</div>
+      </div>
+
+      <div id="weaponOverlay"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
